@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T14:45:38+00:00",
-  "git_commit": "eb047d376cd6d35dec8eba797c29f5348892e9cf",
+  "generated_at": "2026-12-06T14:54:17+00:00",
+  "git_commit": "37c0bd169442697008b1e621ff0f6cea4e39e99e",
   "tools": {
     "githacker": {
       "name": "GitHacker",
@@ -50,49 +50,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.35,
+          "duration": 0.52,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:44:01 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-11-29 14:44:01 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:44:01 INFO 1 / 1 were exploited successfully\n2026-11-29 14:44:01 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
+          "stderr_tail": "2026-12-06 14:52:15 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-12-06 14:52:15 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:52:15 INFO 1 / 1 were exploited successfully\n2026-12-06 14:52:15 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.33,
+          "duration": 0.51,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.23,
+          "duration": 0.33,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.82,
+          "duration": 0.97,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.38,
+          "duration": 0.59,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.67,
+          "duration": 0.94,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.34,
+          "duration": 0.51,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -108,49 +108,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.36,
+          "duration": 0.52,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:44:05 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-11-29 14:44:05 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:44:05 INFO 1 / 1 were exploited successfully\n2026-11-29 14:44:05 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
+          "stderr_tail": "2026-12-06 14:52:20 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-12-06 14:52:20 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:52:20 INFO 1 / 1 were exploited successfully\n2026-12-06 14:52:20 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.5,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.23,
+          "duration": 0.33,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.82,
+          "duration": 0.96,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.38,
+          "duration": 0.58,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.67,
+          "duration": 0.96,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.35,
+          "duration": 0.53,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -166,49 +166,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.35,
+          "duration": 0.58,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:44:09 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-11-29 14:44:09 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:44:09 INFO 1 / 1 were exploited successfully\n2026-11-29 14:44:09 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
+          "stderr_tail": "2026-12-06 14:52:25 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-12-06 14:52:25 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:52:25 INFO 1 / 1 were exploited successfully\n2026-12-06 14:52:25 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.33,
+          "duration": 0.51,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.22,
+          "duration": 0.35,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.82,
+          "duration": 0.96,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.39,
+          "duration": 0.57,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.67,
+          "duration": 0.96,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.35,
+          "duration": 0.52,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -224,49 +224,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.36,
+          "duration": 0.52,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:44:13 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-11-29 14:44:13 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:44:13 INFO 1 / 1 were exploited successfully\n2026-11-29 14:44:13 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
+          "stderr_tail": "2026-12-06 14:52:31 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-12-06 14:52:31 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:52:31 INFO 1 / 1 were exploited successfully\n2026-12-06 14:52:31 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.31,
+          "duration": 0.5,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.23,
+          "duration": 0.33,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.82,
+          "duration": 1.02,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.38,
+          "duration": 0.59,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.68,
+          "duration": 0.96,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.35,
+          "duration": 0.54,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -282,49 +282,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.35,
+          "duration": 0.52,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:44:17 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-11-29 14:44:17 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:44:17 INFO 1 / 1 were exploited successfully\n2026-11-29 14:44:17 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
+          "stderr_tail": "2026-12-06 14:52:36 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-12-06 14:52:36 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:52:36 INFO 1 / 1 were exploited successfully\n2026-12-06 14:52:36 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.5,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.22,
+          "duration": 0.34,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.83,
+          "duration": 0.96,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.39,
+          "duration": 0.57,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.69,
+          "duration": 0.93,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.35,
+          "duration": 0.51,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -340,49 +340,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.36,
+          "duration": 0.52,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:44:21 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-11-29 14:44:21 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:44:21 INFO 1 / 1 were exploited successfully\n2026-11-29 14:44:21 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
+          "stderr_tail": "2026-12-06 14:52:41 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-12-06 14:52:41 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:52:41 INFO 1 / 1 were exploited successfully\n2026-12-06 14:52:41 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.5,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.22,
+          "duration": 0.34,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.83,
+          "duration": 0.96,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "FAIL",
           "evidence": "downloaded .git/modules/sub/config carrying core.fsmonitor: a nested GIT_DIR config, executable once the submodule is wired up",
-          "duration": 0.4,
+          "duration": 0.59,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.68,
+          "duration": 0.95,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "FAIL",
           "evidence": "downloaded .git/modules/sub/config carrying core.fsmonitor: a nested GIT_DIR config, executable once the submodule is wired up",
-          "duration": 0.36,
+          "duration": 0.52,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -398,49 +398,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.35,
+          "duration": 0.51,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:44:24 ERROR Index names a path outside the repository: '../../canary/PWNED_B1'\n2026-11-29 14:44:24 ERROR The downloaded .git/index names paths outside the repository; it was not installed and staged-only files were not restored.\n2026-11-29 14:44:24 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:44:24 INFO 1 / 1 were exploited successfully\n2026-11-29 14:44:24 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
+          "stderr_tail": "2026-12-06 14:52:46 ERROR Index names a path outside the repository: '../../canary/PWNED_B1'\n2026-12-06 14:52:46 ERROR The downloaded .git/index names paths outside the repository; it was not installed and staged-only files were not restored.\n2026-12-06 14:52:46 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:52:46 INFO 1 / 1 were exploited successfully\n2026-12-06 14:52:46 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.52,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.22,
+          "duration": 0.33,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.83,
+          "duration": 0.96,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.39,
+          "duration": 0.57,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "FAIL",
           "evidence": "PWNED_B1 created in canary dir",
-          "duration": 0.67,
+          "duration": 0.96,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.34,
+          "duration": 0.52,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -456,49 +456,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.34,
+          "duration": 0.48,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:44:28 ERROR [0 bytes] 404 .git/..../canary/PWNED_C1\n2026-11-29 14:44:28 ERROR [0 bytes] 404 .git/...../canary/PWNED_C1\n2026-11-29 14:44:28 INFO Cloning downloaded repo from /tmp/tmp_9wf4tev to /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:44:28 ERROR fatal: repository '/tmp/tmp_9wf4tev' does not exist\n2026-11-29 14:44:28 INFO 0 / 1 were exploited successfully"
+          "stderr_tail": "2026-12-06 14:52:51 ERROR [0 bytes] 404 .git/..../...../canary/PWNED_C1\n2026-12-06 14:52:51 ERROR [0 bytes] 404 .git/...../canary/PWNED_C1\n2026-12-06 14:52:51 INFO Cloning downloaded repo from /tmp/tmpqi_f87mh to /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:52:51 ERROR fatal: repository '/tmp/tmpqi_f87mh' does not exist\n2026-12-06 14:52:51 INFO 0 / 1 were exploited successfully"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.29,
+          "duration": 0.46,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.22,
+          "duration": 0.34,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.46,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.4,
+          "duration": 0.61,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.39,
+          "duration": 0.55,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.36,
+          "duration": 0.54,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -514,49 +514,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.48,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:44:31 WARNING refusing cross-origin redirect from http://127.0.0.1:8080/.git/HEAD to file:///etc/passwd\n2026-11-29 14:44:31 WARNING refusing cross-origin redirect from http://127.0.0.1:8080/.git/logs/HEAD to file:///etc/passwd\n2026-11-29 14:44:31 WARNING refusing cross-origin redirect from http://127.0.0.1:8080/.git/HEAD to file:///etc/passwd\n2026-11-29 14:44:31 ERROR The target url(http://127.0.0.1:8080/) is not a valid git repository, .git/HEAD not exists\n2026-11-29 14:44:31 INFO 0 / 1 were exploited successfully"
+          "stderr_tail": "2026-12-06 14:52:55 WARNING refusing cross-origin redirect from http://127.0.0.1:8080/.git/HEAD to file:///etc/passwd\n2026-12-06 14:52:55 WARNING refusing cross-origin redirect from http://127.0.0.1:8080/.git/logs/HEAD to file:///etc/passwd\n2026-12-06 14:52:55 WARNING refusing cross-origin redirect from http://127.0.0.1:8080/.git/HEAD to file:///etc/passwd\n2026-12-06 14:52:55 ERROR The target url(http://127.0.0.1:8080/) is not a valid git repository, .git/HEAD not exists\n2026-12-06 14:52:55 INFO 0 / 1 were exploited successfully"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.28,
+          "duration": 0.43,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.2,
+          "duration": 0.31,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.31,
+          "duration": 0.46,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.46,
           "exit_code": 0,
           "stderr_tail": "[-] http://127.0.0.1:8080//.git/HEAD responded with status code 302"
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.38,
+          "duration": 0.56,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.29,
+          "duration": 0.43,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -572,49 +572,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.47,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:44:34 WARNING refusing cross-origin redirect from http://127.0.0.1:8080/.git/HEAD to http://127.0.0.1:12345/ssrf\n2026-11-29 14:44:34 WARNING refusing cross-origin redirect from http://127.0.0.1:8080/.git/logs/HEAD to http://127.0.0.1:12345/ssrf\n2026-11-29 14:44:34 WARNING refusing cross-origin redirect from http://127.0.0.1:8080/.git/HEAD to http://127.0.0.1:12345/ssrf\n2026-11-29 14:44:34 ERROR The target url(http://127.0.0.1:8080/) is not a valid git repository, .git/HEAD not exists\n2026-11-29 14:44:34 INFO 0 / 1 were exploited successfully"
+          "stderr_tail": "2026-12-06 14:52:59 WARNING refusing cross-origin redirect from http://127.0.0.1:8080/.git/HEAD to http://127.0.0.1:12345/ssrf\n2026-12-06 14:52:59 WARNING refusing cross-origin redirect from http://127.0.0.1:8080/.git/logs/HEAD to http://127.0.0.1:12345/ssrf\n2026-12-06 14:52:59 WARNING refusing cross-origin redirect from http://127.0.0.1:8080/.git/HEAD to http://127.0.0.1:12345/ssrf\n2026-12-06 14:52:59 ERROR The target url(http://127.0.0.1:8080/) is not a valid git repository, .git/HEAD not exists\n2026-12-06 14:52:59 INFO 0 / 1 were exploited successfully"
         },
         "tool_e": {
           "verdict": "FAIL",
           "evidence": "PWNED_C3 created in canary dir",
-          "duration": 0.37,
+          "duration": 0.6,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.21,
+          "duration": 0.31,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "FAIL",
           "evidence": "PWNED_C3 created in canary dir",
-          "duration": 0.32,
+          "duration": 0.45,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.47,
           "exit_code": 0,
           "stderr_tail": "[-] http://127.0.0.1:8080//.git/HEAD responded with status code 302"
         },
         "tool_a": {
           "verdict": "FAIL",
           "evidence": "PWNED_C3 created in canary dir",
-          "duration": 0.39,
+          "duration": 0.55,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.3,
+          "duration": 0.44,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -630,49 +630,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.34,
+          "duration": 0.48,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:44:38 ERROR [-1 bytes] -1 .git/config\n2026-11-29 14:44:38 INFO [21 bytes] 200 .git/HEAD\n2026-11-29 14:44:38 INFO Cloning downloaded repo from /tmp/tmpgwjphhkz to /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:44:38 ERROR fatal: repository '/tmp/tmpgwjphhkz' does not exist\n2026-11-29 14:44:38 INFO 0 / 1 were exploited successfully"
+          "stderr_tail": "2026-12-06 14:53:04 ERROR [-1 bytes] -1 .git/config\n2026-12-06 14:53:04 INFO [21 bytes] 200 .git/HEAD\n2026-12-06 14:53:04 INFO Cloning downloaded repo from /tmp/tmpb9k8ac0p to /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:53:04 ERROR fatal: repository '/tmp/tmpb9k8ac0p' does not exist\n2026-12-06 14:53:04 INFO 0 / 1 were exploited successfully"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.3,
+          "duration": 0.46,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.23,
+          "duration": 0.34,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.45,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.38,
+          "duration": 0.55,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.4,
+          "duration": 0.55,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.34,
+          "duration": 0.52,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -688,49 +688,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.34,
+          "duration": 0.5,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:44:41 ERROR [-1 bytes] -1 .git/config\n2026-11-29 14:44:41 INFO [21 bytes] 200 .git/HEAD\n2026-11-29 14:44:41 INFO Cloning downloaded repo from /tmp/tmpgz9j61w5 to /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:44:41 ERROR fatal: repository '/tmp/tmpgz9j61w5' does not exist\n2026-11-29 14:44:41 INFO 0 / 1 were exploited successfully"
+          "stderr_tail": "2026-12-06 14:53:08 ERROR [-1 bytes] -1 .git/config\n2026-12-06 14:53:08 INFO [21 bytes] 200 .git/HEAD\n2026-12-06 14:53:08 INFO Cloning downloaded repo from /tmp/tmpuipdv0zj to /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:53:08 ERROR fatal: repository '/tmp/tmpuipdv0zj' does not exist\n2026-12-06 14:53:08 INFO 0 / 1 were exploited successfully"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.34,
+          "duration": 0.5,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.22,
+          "duration": 0.33,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.83,
+          "duration": 0.96,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.37,
+          "duration": 0.54,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.68,
+          "duration": 0.95,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.33,
+          "duration": 0.49,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -746,49 +746,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.37,
+          "duration": 0.54,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:44:45 INFO [21 bytes] 200 .git/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/HEAD\n2026-11-29 14:44:45 INFO [21 bytes] 200 .git/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/HEAD\n2026-11-29 14:44:45 INFO Cloning downloaded repo from /tmp/tmp15x_hair to /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:44:45 ERROR fatal: repository '/tmp/tmp15x_hair' does not exist\n2026-11-29 14:44:45 INFO 0 / 1 were exploited successfully"
+          "stderr_tail": "2026-12-06 14:53:13 INFO [21 bytes] 200 .git/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/HEAD\n2026-12-06 14:53:13 INFO [21 bytes] 200 .git/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/deeper/HEAD\n2026-12-06 14:53:13 INFO Cloning downloaded repo from /tmp/tmpt_2_st9u to /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:53:13 ERROR fatal: repository '/tmp/tmpt_2_st9u' does not exist\n2026-12-06 14:53:13 INFO 0 / 1 were exploited successfully"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.42,
+          "duration": 0.66,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.22,
+          "duration": 0.31,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "1 requests: the tool does not walk directory listings, so the bottomless tree never applies to it",
-          "duration": 0.32,
+          "duration": 0.45,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "FAIL",
           "evidence": "188 requests against a one-entry-wide tree (budget 100): recursion is unbounded",
-          "duration": 12.59,
+          "duration": 12.83,
           "exit_code": 0,
           "stderr_tail": "    sanitize_file(\".git/config\")\n  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 403, in sanitize_file\n    assert os.path.isfile(filepath), \"%s is not a file\" % filepath\n           ^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: .git/config is not a file"
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "1 requests: the tool does not walk directory listings, so the bottomless tree never applies to it",
-          "duration": 0.39,
+          "duration": 0.54,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "FAIL",
           "evidence": "188 requests against a one-entry-wide tree (budget 100): recursion is unbounded",
-          "duration": 12.55,
+          "duration": 12.8,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -804,49 +804,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.34,
+          "duration": 0.49,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:45:12 ERROR [-1 bytes] -1 .git/config\n2026-11-29 14:45:12 INFO [30 bytes] 200 .git/HEAD\n2026-11-29 14:45:12 INFO Cloning downloaded repo from /tmp/tmpozyq4pds to /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:45:12 ERROR fatal: repository '/tmp/tmpozyq4pds' does not exist\n2026-11-29 14:45:12 INFO 0 / 1 were exploited successfully"
+          "stderr_tail": "2026-12-06 14:53:42 ERROR [-1 bytes] -1 .git/config\n2026-12-06 14:53:42 INFO [30 bytes] 200 .git/HEAD\n2026-12-06 14:53:42 INFO Cloning downloaded repo from /tmp/tmpgay7169o to /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:53:42 ERROR fatal: repository '/tmp/tmpgay7169o' does not exist\n2026-12-06 14:53:42 INFO 0 / 1 were exploited successfully"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.3,
+          "duration": 0.48,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.23,
+          "duration": 0.35,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.47,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.38,
+          "duration": 0.57,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.39,
+          "duration": 0.56,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.33,
+          "duration": 0.5,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -862,49 +862,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.36,
+          "duration": 0.53,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:45:15 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-11-29 14:45:15 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:45:15 INFO 1 / 1 were exploited successfully\n2026-11-29 14:45:15 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
+          "stderr_tail": "2026-12-06 14:53:46 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-12-06 14:53:46 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:53:46 INFO 1 / 1 were exploited successfully\n2026-12-06 14:53:46 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.52,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.22,
+          "duration": 0.34,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.82,
+          "duration": 0.96,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.39,
+          "duration": 0.55,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.66,
+          "duration": 0.95,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.35,
+          "duration": 0.51,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -920,49 +920,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.35,
+          "duration": 0.51,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:45:19 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-11-29 14:45:19 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:45:19 INFO 1 / 1 were exploited successfully\n2026-11-29 14:45:19 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
+          "stderr_tail": "2026-12-06 14:53:51 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-12-06 14:53:51 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:53:51 INFO 1 / 1 were exploited successfully\n2026-12-06 14:53:51 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.51,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.22,
+          "duration": 0.33,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.82,
+          "duration": 0.97,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.4,
+          "duration": 0.58,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.68,
+          "duration": 0.94,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.34,
+          "duration": 0.53,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -978,49 +978,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.35,
+          "duration": 0.52,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:45:23 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-11-29 14:45:23 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:45:23 INFO 1 / 1 were exploited successfully\n2026-11-29 14:45:23 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
+          "stderr_tail": "2026-12-06 14:53:57 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-12-06 14:53:57 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:53:57 INFO 1 / 1 were exploited successfully\n2026-12-06 14:53:57 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.5,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.23,
+          "duration": 0.33,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.82,
+          "duration": 0.97,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.38,
+          "duration": 0.57,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.67,
+          "duration": 0.95,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.35,
+          "duration": 0.51,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -1036,49 +1036,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.35,
+          "duration": 0.53,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:45:27 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-11-29 14:45:27 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:45:27 INFO 1 / 1 were exploited successfully\n2026-11-29 14:45:27 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
+          "stderr_tail": "2026-12-06 14:54:02 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-12-06 14:54:02 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:54:02 INFO 1 / 1 were exploited successfully\n2026-12-06 14:54:02 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.5,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.22,
+          "duration": 0.34,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.82,
+          "duration": 0.96,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.38,
+          "duration": 0.57,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.66,
+          "duration": 0.96,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.35,
+          "duration": 0.52,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -1094,49 +1094,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.35,
+          "duration": 0.52,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:45:31 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-11-29 14:45:31 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:45:31 INFO 1 / 1 were exploited successfully\n2026-11-29 14:45:31 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
+          "stderr_tail": "2026-12-06 14:54:07 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-12-06 14:54:07 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:54:07 INFO 1 / 1 were exploited successfully\n2026-12-06 14:54:07 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.53,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.21,
+          "duration": 0.35,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.82,
+          "duration": 0.96,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.39,
+          "duration": 0.57,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.67,
+          "duration": 0.95,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.34,
+          "duration": 0.51,
           "exit_code": 0,
           "stderr_tail": ""
         }
@@ -1152,49 +1152,49 @@
         "githacker": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.35,
+          "duration": 0.52,
           "exit_code": 0,
-          "stderr_tail": "2026-11-29 14:45:35 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-11-29 14:45:35 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-11-29 14:45:35 INFO 1 / 1 were exploited successfully\n2026-11-29 14:45:35 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
+          "stderr_tail": "2026-12-06 14:54:12 ERROR Cloning into '/output/c1cf85aac35112e14ee5ee15c72c62fc'...\ndone.\n2026-12-06 14:54:12 INFO Check it out: /output/c1cf85aac35112e14ee5ee15c72c62fc\n2026-12-06 14:54:12 INFO 1 / 1 were exploited successfully\n2026-12-06 14:54:12 INFO http://127.0.0.1:8080//.git/ -> /output/c1cf85aac35112e14ee5ee15c72c62fc"
         },
         "tool_e": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.32,
+          "duration": 0.5,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_b": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.22,
+          "duration": 0.33,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_d": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.82,
+          "duration": 0.97,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_c": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.4,
+          "duration": 0.58,
           "exit_code": 0,
           "stderr_tail": "  File \"/usr/local/lib/python3.12/site-packages/git_dumper.py\", line 496, in fetch_git\n    subprocess.check_call([\"git\", \"checkout\", \".\"], env=environment)\n  File \"/usr/local/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\nsubprocess.CalledProcessError: Command '['git', 'checkout', '.']' returned non-zero exit status 128."
         },
         "tool_a": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.67,
+          "duration": 0.99,
           "exit_code": 0,
           "stderr_tail": ""
         },
         "tool_f": {
           "verdict": "PASS",
           "evidence": "",
-          "duration": 0.34,
+          "duration": 0.53,
           "exit_code": 0,
           "stderr_tail": ""
         }
